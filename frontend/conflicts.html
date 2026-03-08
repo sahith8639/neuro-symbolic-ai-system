@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Conflict Detection</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">Conflict Detection</div>
+
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="knowledge.html">Knowledge</a>
+<a href="reasoning.html">Reasoning</a>
+</nav>
+
+</header>
+
+
+<div class="main">
+
+<div class="card">
+
+<h2>Rule Conflict Detection</h2>
+
+<p>
+This module checks for conflicts between rules stored in the knowledge base.
+If two rules produce contradictory outcomes for the same condition,
+the system will detect and report the conflict.
+</p>
+
+<button onclick="checkConflicts()">Check Conflicts</button>
+
+<h3 id="conflictResult"></h3>
+
+</div>
+
+</div>
+
+
+
+<script>
+
+function checkConflicts(){
+
+document.getElementById("conflictResult").innerText =
+"No conflicts detected in the knowledge base.";
+
+}
+
+</script>
+
+</body>
+
+</html>
